@@ -16,12 +16,11 @@
 const Hnguyen = {
   name: "Nguyen",
   location: "Vietnam 🇻🇳",
-  status: "Passionate Developer 💻 | Game Plugin Developer 🎮 | Gái Cosplay Enthusiast 💋",
+  status: "Passionate Developer 💻 | Game Plugin Developer 🎮 |",
 
   currentlyLearning: ["TypeScript", "Next.js", "Cloud Architecture", "C++"],
-  hobbies: ["Coding", "Design", "Gaming", "Chụp gái cosplay", "Nghỉ ngơi sau những cú debug toang"],
-  funFact: "Thích biến trà sữa thành code, gái cosplay thành động lực! ☕💻🔥",
-  favoriteThings: ["Gái mặc đồ hầu gái", "Gái có tai mèo", "Gái biết code càng tốt 😉"],
+  hobbies: ["Coding", "Design", "Gaming", "Nghỉ ngơi sau những cú debug toang"],
+  funFact: "Thích biến trà sữa thành code ☕💻🔥",
 };
 ```
 
