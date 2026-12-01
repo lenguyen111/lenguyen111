@@ -32,7 +32,6 @@ const Hnguyen = {
 - 🌱 Học thêm về **React nâng cao** và **các hạ tầng nâng cao**
 - 🎯 Tạo **chế độ chơi tùy biến**, thêm tính năng độc lạ cho game loz
 - 💬 Có thể hỏi tớ về: **JavaScript, TypeScript, React, Node.js, Phát triển Game**
-- 💸 Đang hoạt động với vai trò **Seller Neverlose tại Việt Nam**
 - ⚡ Fun fact: **Từng mất 3 tiếng chỉ để fix 1 dấu `;`... và vẫn tái phạm như thường.** 🥲
 
 ---
